@@ -1,5 +1,5 @@
 context:
-  version: "3.1.6"
+  version: "3.2.0"
 
 package:
   name: eleventy
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/@11ty/eleventy/-/eleventy-${{ version }}.tgz
-  sha256: 326f9e03a76665722c723be64e1021353143f6941fe1f53dd9d700405fd539a3
+  sha256: ef0b0236ae17b461a397f5c40a14a07bfa8c6c0c94f591589d8ed4fb4fe41fea
 
 build:
   number: 0
